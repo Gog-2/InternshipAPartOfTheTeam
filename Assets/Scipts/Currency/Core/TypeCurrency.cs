@@ -1,4 +1,4 @@
-namespace Scipts
+namespace Сurrency
 {
     public enum TypeCurrency
     {

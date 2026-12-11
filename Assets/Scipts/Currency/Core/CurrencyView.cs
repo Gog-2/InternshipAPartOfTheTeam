@@ -1,8 +1,7 @@
-using System;
 using TMPro;
 using UnityEngine;
 
-namespace Scipts
+namespace Сurrency
 {
     public class CurrencyView : MonoBehaviour
     {
@@ -12,7 +11,7 @@ namespace Scipts
 
         public void Start()
         {
-            S_SpendingValue.ApplyCurrencyView(this);
+            S_SpendingCurrency.ApplyCurrencyView(this);
         }
 
         public void ChangeValue(int value)

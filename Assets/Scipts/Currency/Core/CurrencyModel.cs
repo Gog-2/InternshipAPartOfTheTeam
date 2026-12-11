@@ -1,6 +1,6 @@
 using System;
 
-namespace Scipts
+namespace Сurrency
 {
     public class CurrencyModel
     {

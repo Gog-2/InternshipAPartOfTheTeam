@@ -1,6 +1,6 @@
-using Scipts;
+using Сurrency;
 
-public static class S_SpendingValue
+public static class S_SpendingCurrency
 {
     private static WalletManager _walletManager;
 

@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using Scipts;
+using Сurrency;
 using UnityEngine;
 
 public class WalletManager : MonoBehaviour
@@ -9,7 +9,7 @@ public class WalletManager : MonoBehaviour
     public void Awake()
     {
         InitCurrencyHolders();
-        S_SpendingValue.Init(this);
+        S_SpendingCurrency.Init(this);
     }
 
     private void InitCurrencyHolders()
